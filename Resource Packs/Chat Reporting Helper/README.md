@@ -54,10 +54,6 @@ Goals:
 >
 > **A**: No, only the minimum strings that are required for clear understanding.
 
-> **Q**: Does this support any related mods?
->
-> **A**: As of version 7.0, mod support has been removed. [Click for more info](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/1205)
-
 > **Q**: I don't see the changed phrase where I should see it.
 >
 > **A**: That might be due to a lack of resource pack translation in your language, so default phrases are displayed as a fallback. [Please contribute!](https://crowdin.com/project/fabulously-optimized)
