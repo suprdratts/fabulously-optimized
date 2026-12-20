@@ -1,9 +1,86 @@
 # Fabulously Optimized changelog
 This is the changelog for the Fabric modpack [Fabulously Optimized](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized). See the [version support FAQ](https://wiki.download.fo/version-support).
 
+# Deep Freeze (16.x.x)
+
+## 26.4.1
+
+### 16.1.0-alpha.2 (2026-12-19)
+
+- Updated Mod Menu, Skyboxify
+- Updated default F3 screen layout to latest
+- Force-enabled: Debugify
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone
+
+### 16.1.0-alpha.1 (2026-12-18)
+
+Minecraft 26.4.1 brought more fixes for Vulkan and Realms, no more rain in caves! All alpha testers are advised to update.
+
+- Readded Remove Reloading Screen
+- Updated Entity Texture Features, Cubes Without Borders, Fabric API, Iris Shaders, Lithium, Mod Menu, Renice Shot, Skyboxify, Sodium Extra
+- Modpack mods will now be locked from updates and removals by default on CurseForge App
+  - Users can easily differentiate between modpack's mods and added mods, thereby avoiding accidental mod updates or removals
+  - Padlock 🔒 can be clicked on each mod to allow updating, disabling or removing it
+  - This is similar to the default experience on Modrinth App and Prism Launcher
+- Force-enabled: Debugify, Skyboxify
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone
+
+## 26.4
+
+### 16.0.0-alpha.3 (2026-12-15)
+
+- Readded Skyboxify, Sodium Shadowy Path Blocks
+- Updated Cloth Config API, Controlify, Fabric API, Forge Config API Port, Ixeris, LambDynamicLights, ModernFix-mVUS, Renice Shot
+- Removed Controlify config defaults
+  - Controlify updated and now the Steam API is provided as an opt-in prompt with clear description
+- Updated Hebrew, Malay (Latin and Jawi) translation
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone, Remove Reloading Screen
+
+### 16.0.0-alpha.2 (2026-12-10)
+
+Note that Minecraft 26.4.1 will be released soon with Realms and Vulkan fixes.
+
+- Readded Animatica Refabricated, Iris Shaders, ModernFix-mVUS
+  - Iris has returned with fixes and Vulkan support! AMD GPUs will use OpenGL for now due to driver issues. 
+- Updated Fabric API
+- Disabled Steam API (Steam Controller and Steam Deck support) in Controlify by default
+  - The way this works is by adding "Spacewar" to your Steam games and launching it, that can cause a lot of confusion
+  - This only affects Controlify 4.0.0+, older versions of the modpack are unaffected for now and will get the option change when Controlify gets updated there
+- Temporarily removed: e4mc, FastQuit, Language Reload, OptiGUI, Paginated Advancements, Puzzle, Polytone, Remove Reloading Screen, Skyboxify, Sodium Shadowy Path Blocks
+
+### 16.0.0-alpha.1 (2026-12-09)
+
+Time to start testing the Deep Freeze! Or maybe Deep Burn, as Vulkan is now the default where supported.
+
+- Updated Entity Model Features, Entity Texture Features, Better Block Entities, Cape Provider, Cloth Config API, Config Manager, Controlify, Crash Assistant, Debugify, Dynamic FPS, Entity Culling, Fabric API, Forge Config API Port, ImmediatelyFast, Ixeris, LambDynamicLights, Lithium, Main Menu Credits, Mod Menu, MoreCulling, Reese's Sodium Options, Renice Shot, Sodium, Sodium Extra, YetAnotherConfigLib, Zoomify
+- Temporarily removed: Animatica Refabricated, e4mc, FastQuit, Iris, Language Reload, ModernFix-mVUS, OptiGUI, Paginated Advancements, Puzzle, Polytone, Remove Reloading Screen, Skyboxify, Sodium Shadowy Path Blocks
+  - Iris has an update, but there a critical bug was found with AMD graphics cards, so it was not included for now
+
 # Wilderness Bound (15.x.x)
 
 ## 26.3
+
+### 15.0.0 (2026-12-19)
+
+This update is bringing performance improvements.
+
+Changes between 15.0.0-beta.6 and 15.0.0:
+
+- Updated Entity Model Features, Entity Texture Features, Animatica Refabricated, Cloth Config API, Controlify, Cubes Without Borders, Dynamic FPS, Entity Culling, Fabric API, ImmediatelyFast, Ixeris, LambDynamicLights, Lithium, Mod Menu, ModernFix-mVUS, Polytone, Skyboxify, Sodium Shadowy Path Blocks, YetAnotherConfigLib, Zoomify
+  - Sodium and related mod updates skipped to keep Iris compatible
+- Modpack mods will now be locked from updates and removals by default on CurseForge App
+  - Users can easily differentiate between modpack's mods and added mods, thereby avoiding accidental mod updates or removals
+  - Padlock 🔒 can be clicked on each mod to allow updating, disabling or removing it
+  - This is similar to the default experience on Modrinth App and Prism Launcher
+- Updated Hebrew, Malay (Jawi and Latin) translations
+
+### 15.0.0-beta.6 (2026-12-06)
+
+- Updated Entity Model Features, Better Block Entities, Fabric API, Fabric Language Kotlin, Iris Shaders, Mod Menu, MoreCulling, Reese's Sodium Options, Sodium, Sodium Extra
+  - Major updates to Sodium and Iris mean there should be less crashes and glitches, but may be incompatibilities with mods added by you
+- Chat Reporting Helper resource pack got a major update with simplified phrasing
+- Updated Crash Assistant mod blaming script
+- Updated Estonian, Hebrew, Russian translations
 
 ### 15.0.0-beta.5 (2026-11-29)
 
@@ -98,6 +175,21 @@ Chaos Cubed is here and with it comes the early support for Vulkan graphics API!
 - Vulkan is _not_ enabled by default and Mojang does _not_ recommend most users to use it just yet
 - When enabling Vulkan, a few mods may stop working, e.g. you cannot use Iris Shaders with it
 - OpenGL remains supported and no deprecation deadline has been set
+
+### 14.2.0 (2026-12-19)
+
+- Removed No Chat Reports - taken down on CurseForge by Mojang
+  - The resource pack Chat Reporting Helper will continue to be in the modpack to inform users from within vanilla UIs
+  - See [#1205](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/1205) for details
+- Updated Entity Model Features, Entity Texture Features, Animatica Reloaded, Cloth Config API, Config Manager, Controlify, Cubes Without Borders, Cubes Without Borders, Dynamic FPS, Entity Culling, Fabric API, Fabric Language Kotlin, ImmediatelyFast, Ixeris, LambDynamicLights, Mod Menu, ModernFix-mVUS, MoreCulling, OptiGUI, Polytone, Reese's Sodium Options, Skyboxify, Sodium Extra, Sodium Shadowy Path Blocks, YetAnotherConfigLib, Zoomify
+  - Sodium and related mod updates skipped to keep Iris compatible
+- Chat Reporting Helper resource pack got a major update with simplified phrasing
+  - When updating from previous version, Mod Menu Helper and Chat Reporting Helper resource packs will get turned off, please re-enable them manually
+- Modpack mods will now be locked from updates and removals by default on CurseForge App
+  - Users can easily differentiate between modpack's mods and added mods, thereby avoiding accidental mod updates or removals
+  - Padlock 🔒 can be clicked on each mod to allow updating, disabling or removing it
+  - This is similar to the default experience on Modrinth App and Prism Launcher
+- Backported some translation updates
 
 ### 14.1.2 (2026-11-01)
 

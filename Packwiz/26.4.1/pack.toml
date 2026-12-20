@@ -1,0 +1,13 @@
+name = "Fabulously Optimized"
+author = "robotkoer"
+version = "16.1.0-alpha.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9384a78a40023a654f71ce1806a227990e1e56824bbde3dcaf902d1c7f41be7f"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"
